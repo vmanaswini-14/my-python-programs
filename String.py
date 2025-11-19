@@ -1,0 +1,11 @@
+course = 'its_me'
+print("hey its 'me'")
+print ('Dude how are "youu".......')
+print ('''hey bro how are you hoping you are doing great .. i have seen you multiple times and you look litte tensed is everything okk!!''')
+print(course[1])
+print(course[-1])
+print(course[0:4])
+print(course[1:])
+print(course[:4])
+print(course[:])
+print(course[1:-1])

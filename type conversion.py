@@ -1,0 +1,8 @@
+name = input('What is your name? ')
+print(type(name))
+age = int(input('enter age '))
+print(type(age))
+percentage = float(input('enter your marks '))
+print(type(percentage))
+is_correct = bool(input('yes or no '))
+print(type(is_correct))
